@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from "react"
- function project1(props){
+ function Project1(props){
     return(
         <div>
            <h2>{props.name}</h2>
            <p>{props.color}</p>
+           <h2>{props.text}</h2>
         </div>
     )
  }
- export default project1;
+ export default Project1;
